@@ -8,12 +8,18 @@ import { IMG } from "./data";
 
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 64 56" className={className} aria-hidden>
-      <path d="M6 28 30 7l24 21" stroke="currentColor" strokeWidth="6" fill="none" strokeLinecap="round" strokeLinejoin="round" className="text-primary" />
-      <path d="M13 26v24h26" stroke="currentColor" strokeWidth="6" fill="none" strokeLinecap="round" className="text-primary" />
-      <rect x="22" y="27" width="11" height="11" rx="1.5" className="fill-primary" />
-      <path d="M39 50c0-14 8-21 20-22-1 13-9 21-20 22z" className="fill-leaf" />
-      <path d="M42 47c4-6 8-10 13-13" stroke="white" strokeWidth="1.8" fill="none" />
+    <svg viewBox="0 0 160 140" className={className} aria-hidden>
+      <path d="M116 47V25h16v38" className="fill-logo" />
+      <path d="M20 65 76 19q5-4 10 0l50 44" stroke="currentColor" strokeWidth="13" fill="none" strokeLinecap="round" strokeLinejoin="round" className="text-logo" />
+      <path d="M40 62v53h45" stroke="currentColor" strokeWidth="13" fill="none" strokeLinecap="square" strokeLinejoin="round" className="text-logo" />
+      <g className="fill-logo">
+        <rect x="69" y="55" width="14" height="17" rx="2" />
+        <rect x="88" y="55" width="14" height="17" rx="2" />
+        <rect x="69" y="77" width="14" height="17" rx="2" />
+        <rect x="88" y="77" width="14" height="17" rx="2" />
+      </g>
+      <path d="M81 119c-3-38 19-66 65-69 1 42-20 67-65 69z" className="fill-leaf" />
+      <path d="M79 123c16-25 32-43 52-56" stroke="var(--primary-foreground)" strokeWidth="4" fill="none" strokeLinecap="round" />
     </svg>
   );
 }

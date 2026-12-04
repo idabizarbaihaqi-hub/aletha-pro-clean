@@ -32,6 +32,7 @@
 @theme inline {
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
   --color-lavender: var(--lavender);
+  --color-logo: var(--logo);
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-leaf: var(--leaf);
@@ -94,11 +95,16 @@
   --accent: oklch(0.94 0.04 295);
   --accent-foreground: oklch(0.42 0.22 290);
   --lavender: oklch(0.95 0.035 295);
+  --logo: oklch(0.32 0.18 285);
   --success: oklch(0.68 0.17 150);
   --warning: oklch(0.85 0.13 85);
   --leaf: oklch(0.7 0.18 145);
   --gradient-primary: linear-gradient(135deg, oklch(0.55 0.25 295), oklch(0.45 0.25 280));
   --gradient-soft: linear-gradient(160deg, oklch(0.93 0.05 300), oklch(0.98 0.015 295));
+  --gradient-auth:
+    radial-gradient(ellipse at 92% 5%, oklch(0.86 0.09 302 / 0.7), transparent 43%),
+    radial-gradient(ellipse at 4% 22%, oklch(0.94 0.035 320 / 0.75), transparent 42%),
+    linear-gradient(180deg, oklch(0.98 0.012 295), oklch(1 0 0) 58%);
   --shadow-soft: 0 8px 24px -12px oklch(0.45 0.2 290 / 0.35);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
@@ -136,6 +142,7 @@
   --muted-foreground: oklch(0.704 0.04 256.788);
   --accent: oklch(0.279 0.041 260.031);
   --accent-foreground: oklch(0.984 0.003 247.858);
+  --logo: oklch(0.85 0.08 295);
   --destructive: oklch(0.704 0.191 22.216);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(1 0 0 / 10%);
@@ -170,4 +177,5 @@
 
 @utility bg-gradient-primary { background-image: var(--gradient-primary); }
 @utility bg-gradient-soft { background-image: var(--gradient-soft); }
+@utility bg-auth { background-image: var(--gradient-auth); }
 @utility shadow-soft { box-shadow: var(--shadow-soft); }
