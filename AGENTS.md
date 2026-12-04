@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## ALETHA PRO CLEAN
+- Shared app pieces live in src/components/aletha/ (ui.tsx frame/nav/header, order.tsx timeline/map, data.ts sample data): keeps every screen consistent.
+- Role is simulated from the login email prefix (admin… → /admin, petugas… → /petugas, else /pelanggan) in roleFromEmail: prototype has no backend yet.
+- Dashboard sub-sections are local tab state behind a BottomNav, not routes: prototype simplicity.
